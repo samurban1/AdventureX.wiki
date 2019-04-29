@@ -1,1 +1,1 @@
-## # Welcome to the AdventureX wiki!
+## Welcome to the AdventureX wiki!
